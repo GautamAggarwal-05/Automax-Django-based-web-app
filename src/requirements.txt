@@ -2,3 +2,15 @@ asgiref==3.13.0
 Django==6.1.2
 sqlparse==0.6.0
 tzdata==2026.5
+
+django-environ
+python-dotenv
+kafka-python
+django-localflavor
+django-crispy-forms
+crispy-bootstrap4
+django-filter
+
+whitenoise
+gunicorn
+psycopg[binary]
