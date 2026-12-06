@@ -45,7 +45,11 @@ CSRF_TRUSTED_ORIGINS = env.list(
     default=[]
 )
 
-
+if RENDER_EXTERNAL_HOSTNAME:
+    CSRF_TRUSTED_ORIGINS.append(
+        f"https://{RENDER_EXTERNAL_HOSTNAME}"
+    )
+    
 # Application definition
 
 INSTALLED_APPS = [
