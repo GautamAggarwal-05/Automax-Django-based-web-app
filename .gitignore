@@ -4,3 +4,8 @@ db.sqlite3
 .env
 media/
 staticfiles/
+.neon
+node_modules/
+.env.local
+.env.*
+!.env.example
